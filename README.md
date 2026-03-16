@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm John Cañete 👋
 
-<!--
-**superbyte23/superbyte23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack Laravel Developer & IT Educator based in Cebu, Philippines 🇵🇭
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- **Backend:** Laravel 12, PHP 8.4, REST APIs
+- **Frontend:** Livewire 4, Alpine.js, Tailwind CSS
+- **Database:** MySQL, SQLite
+- **Hardware:** Arduino, Motor Drivers, Sensors
+- **Tools:** Git, Composer, WSL2
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📦 Open Source
+- **[sileo-livewire](https://packagist.org/packages/superbyte23/sileo-livewire)**
+  — Laravel package integrating Sileo toast notifications into Livewire 4
+
+## 🚀 Notable Projects
+- **ContestPro** — Electronic judging and tabulation system
+- **Intramural Leaderboard** — Real-time Laravel + Livewire leaderboard app
+- **Task Manager API** — REST API built with Laravel design patterns
+
+## 📖 Currently Learning
+- Laravel design patterns
+- Testing with Pest
+- Senior-level software architecture
+
+## 📫 Connect
+- GitHub: [@superbyte23](https://github.com/superbyte23)
