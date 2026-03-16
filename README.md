@@ -1,6 +1,6 @@
 # Hi, I'm John Cañete 👋
 
-Fullstack Laravel Developer & IT Educator based in Cebu, Philippines 🇵🇭
+Fullstack Laravel Developer & IT Educator based in Negros Island Region, Philippines 🇵🇭
 
 ## 🔧 Tech Stack
 - **Backend:** Laravel 12, PHP 8.4, REST APIs
