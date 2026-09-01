@@ -1,4 +1,4 @@
-# Hi, I'm John Cañete 👋
+# Hi, I'm Superbyte 👋
 
 Fullstack Laravel Developer & IT Educator based in Negros Island Region, Philippines 🇵🇭
 
