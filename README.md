@@ -1,4 +1,4 @@
-# Hi, I'm Superbyte 👋
+# Hi, I'm John 👋
 
 Fullstack Laravel Developer & IT Educator based in Negros Island Region, Philippines 🇵🇭
 
